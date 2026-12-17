@@ -1,0 +1,6 @@
+{
+  "appId": "com.mehul.arrowescape",
+  "appName": "Arrow Escape",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
